@@ -1,0 +1,7 @@
+data/
+*.pha
+*.rmf
+*.arf
+*.rsp
+__pycache__/
+.ipynb_checkpoints/
