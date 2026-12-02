@@ -10,8 +10,6 @@ X-ray spectral analysis of the classical nova **V1405 Cas (Nova Cas 2021)** usin
 6. Convert flux to **luminosity**, L = 4πD²F.
 7. Run a **Monte-Carlo goodness-of-fit test**: simulate Poisson realisations of the best-fit model and compare their χ² with the observed value.
 
-![spectrum](figures/nova_cas_2021_spectrum.png)
-
 ## Models
 
 | Name | Model | Free parameters |
